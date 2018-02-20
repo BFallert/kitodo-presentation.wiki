@@ -1,0 +1,1 @@
+Aktualisierungshinweise auf Kitodo.Presentation 2.2.0
