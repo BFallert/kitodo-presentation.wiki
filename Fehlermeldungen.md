@@ -15,3 +15,6 @@ In der Html-Ansicht (in Developertools von Chrom) ist folgender Code zu sehen:
 Anhand von `title="Bildbearbeitung wird nicht unterstützt"` ist zu erkennen das die Bildbearbeitung nicht unterstützt wird.
 ### Abhilfe
 In dem Plugin "DLF: Seitenansicht" muss ein Haken bei "Internen Proxy verwenden" gesetzt sein, dann wird die Bildbearbeitung unterstützt.
+
+### Seiteneffekt
+Kann Seiteneffekte beim Einsatz eines Imageservers verursachen, dort muss dieser Eintrag ggf. ausgeschaltet werden.
