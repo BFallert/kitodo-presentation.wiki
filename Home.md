@@ -7,3 +7,5 @@ Dies ist ein Versuch wichtige Informationen für Kitodo.Presentation zu dokument
 [[Typo3-Konfiguration]]
 
 [[Aktualisierungshinweise]]
+
+[[Fehlermeldungen]]
